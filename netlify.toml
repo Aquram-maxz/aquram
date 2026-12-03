@@ -1,0 +1,15 @@
+# Netlify serves ONLY the AQURAM React client.
+# The API (Express + SQLite) must run on a Node host — set
+# VITE_API_BASE in Netlify's environment variables to its URL.
+[build]
+  command = "npm run build"
+  publish = "client/dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+# SPA fallback (the app uses a single route today)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# runtime data (database + uploaded PDFs — never commit)
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# secrets — never commit
+.env
+
+# build output (rebuilt on every deploy)
+client/dist/
+
+# generated test fixtures (recreate with: npm run fixtures)
+fixtures/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
